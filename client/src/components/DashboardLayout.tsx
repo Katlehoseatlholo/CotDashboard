@@ -24,7 +24,7 @@ import { useIsMobile } from "@/hooks/useMobile";
 import {
   LayoutDashboard, LogOut, PanelLeft, FileText, TrendingUp,
   Activity, Landmark, BarChart3, Archive, Shield, Users, Building2, FolderArchive, Layers, GraduationCap,
-  Calendar, Grid3X3, History, CreditCard, BookOpen, Bell, Zap
+  Calendar, Grid3X3, History, CreditCard, BookOpen, Bell, Zap, Rocket
 } from "lucide-react";
 import { CSSProperties, useEffect, useRef, useState } from "react";
 import { useLocation } from "wouter";
@@ -33,27 +33,26 @@ import { Button } from "./ui/button";
 
 const menuItems = [
   { icon: LayoutDashboard, label: "Master Dashboard", path: "/dashboard" },
-  { icon: FileText, label: "COT Report", path: "/cot-report" },
+  { icon: Rocket, label: "Getting Started", path: "/getting-started" },
   { icon: Building2, label: "CB Institutional Report", path: "/cb-report" },
+  { icon: FileText, label: "COT Report", path: "/cot-report" },
   { icon: TrendingUp, label: "Trading Bias", path: "/trading-bias" },
   { icon: Activity, label: "Market Sentiment", path: "/market-sentiment" },
-  { icon: Landmark, label: "Central Banks", path: "/central-banks" },
+  { icon: Landmark, label: "Interest Rate Tracker", path: "/central-banks" },
   { icon: Layers, label: "Pair Report Cards", path: "/pair-reports" },
-  { icon: BarChart3, label: "Fundamentals", path: "/fundamentals" },
-  { icon: Archive, label: "COT Archive", path: "/archive" },
-  { icon: FolderArchive, label: "CB Archive", path: "/cb-archive" },
+  { icon: Archive, label: "COT Archive", path: "/report-archive" },
+  { icon: FolderArchive, label: "CB Archive", path: "/cb-report-archive" },
   { icon: GraduationCap, label: "Academy", path: "/academy" },
   { icon: Calendar, label: "Economic Calendar", path: "/economic-calendar" },
-  { icon: Grid3X3, label: "Correlation Heatmap", path: "/correlation" },
-  { icon: History, label: "Signal History", path: "/signals" },
-  { icon: Bell, label: "Signal Alerts", path: "/alerts" },
-  { icon: BookOpen, label: "Trading Journal", path: "/journal" },
+  { icon: History, label: "Signal History", path: "/signal-history" },
+  { icon: Bell, label: "Signal Alerts", path: "/signal-alerts" },
+  { icon: BookOpen, label: "Trading Journal", path: "/trading-journal" },
   { icon: Zap, label: "Subscription", path: "/subscription" },
   { icon: CreditCard, label: "Pricing", path: "/pricing" },
 ];
 
 const adminMenuItems = [
-  { icon: Users, label: "User Management", path: "/admin/users" },
+  { icon: Users, label: "User Management", path: "/admin-users" },
 ];
 
 const SIDEBAR_WIDTH_KEY = "sidebar-width";
